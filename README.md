@@ -11,6 +11,6 @@ Here are some ideas to get you started:
 - 💬 Ask me about Generative AI, 3D interactive websites and Web portals
 - 📫 How to reach me: tabishmairaj81@gmail.com
 
--CONNECT WITH ME:
-[![Facebook](https://shields.io)](https://facebook.com/tabish.mairaj.14)
+
+
 
